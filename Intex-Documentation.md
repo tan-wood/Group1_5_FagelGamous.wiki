@@ -25,3 +25,4 @@
 <img width="1920" alt="Screenshot 2023-04-17 at 9 24 41 AM" src="https://user-images.githubusercontent.com/103207326/232535497-002d42f5-bfc8-4c44-99aa-753f8510a7d3.png">
 
 ## React Front End
+## How to add Environment Variables to your Elastic Beanstalk Environment and VS
