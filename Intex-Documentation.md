@@ -26,3 +26,15 @@
 
 ## React Front End
 ## How to add Environment Variables to your Elastic Beanstalk Environment and VS
+1. When setting up your ELB Env, make sure to add them here with the key being the same as what you set up in VS. If you forget or don't have them set up in VS yet, don't worry, you can add and edit them later
+<img width="1920" alt="Screenshot 2023-04-17 at 9 22 24 AM" src="https://user-images.githubusercontent.com/103207326/232535360-5b9b076a-ff8a-4ba2-b689-faeba3abf21f.png">
+2. In VS
+* right click on your project and go all the way down to properties.
+<img width="1920" alt="Screenshot 2023-04-17 at 9 43 12 AM" src="https://user-images.githubusercontent.com/103207326/232539533-5ac3f0e1-3319-4184-afa4-6432bbc0076c.png">
+* Then go to debug and click on the link
+<img width="1920" alt="Screenshot 2023-04-17 at 9 43 25 AM" src="https://user-images.githubusercontent.com/103207326/232539713-d8d93cdc-651d-4c42-bae6-a93fb7c5155c.png">
+* finally, add the environment variable in uppercase and make sure to click out of it, like into the above env variable section to ensure it saves. You will know it has saved if you see a new input box pop up under the one you just created.
+<img width="1920" alt="Screenshot 2023-04-17 at 9 43 42 AM" src="https://user-images.githubusercontent.com/103207326/232539918-6d1aa671-dea2-48dd-8bb0-7cc9c66f6afb.png">
+* then in your code you will use 
+`Environment.GetEnvironmentVariable("NAME_OF_YOUR_ENV_VAR")`
+<img width="1920" alt="Screenshot 2023-04-17 at 9 46 18 AM" src="https://user-images.githubusercontent.com/103207326/232540194-4dda3ff2-eec0-443f-94d8-8b74ed35d88a.png">
